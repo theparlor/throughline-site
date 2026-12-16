@@ -6,7 +6,7 @@
 - Worktree and branch: `../throughline-site-wt-2026-10-31-name-purge-record`, `agent/claude/2026-10-31-name-purge-record`
 - Base and head commits: base `af48f52`; head recorded at merge.
 - Owned paths: `.intent/retirements`, `.agents/handoffs`
-- Changed paths:
+- Changed paths: `.intent/retirements/LEDGER.md`, `.intent/retirements/RET-2026-10-31-name-purge.md`, and this session's own handoff and task record (commit `90bce28`) (backfilled 2026-12-16 from git log)
 - Canonical inputs:
 - Generated outputs:
 - External reads:

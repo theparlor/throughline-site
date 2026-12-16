@@ -1,0 +1,22 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../throughline-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "d4e6416",
+  "objective": "close the fleet-standards gaps: site check before every land, root CONTEXT.md with the class declaration, README glyph, handoff backfill and enforcement",
+  "owned_paths": [
+    "tools",
+    "tests",
+    "CONTEXT.md",
+    "README.md",
+    ".gitignore",
+    ".agents/repository-policy.json",
+    ".agents/handoffs",
+    ".intent/INTENT.md"
+  ],
+  "started": "2026-12-16T12:57:50-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T13:03:41-05:00"
+}
